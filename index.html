@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Workshop Paternidade</title>
+<meta name="description" content="Workshop Paternidade: do órfão ao filho. Conferência Paternidade, À mesa com o Pai, 27 a 29 de novembro de 2026.">
+<meta name="theme-color" content="#0d2178">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Montserrat:wght@400;500;600;800&family=Dancing+Script:wght@600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: acolhedor e convidativo, como o site de uma igreja viva; o conteúdo é o do workshop.
+   IDEA: a mesa posta no alto da colina; o site convida a sentar e caminhar junto, seção por seção.
+   PICTURE: a capa em tela cheia com zoom lento; faixa de texto correndo; fotos em cartões e galerias.
+   COLOUR and TYPE: azul do céu da capa, verde da grama, branco; DM Serif Display + Dancing Script + Montserrat.
+   LAYOUT: topo fixo, capa, faixa, blocos alternando branco e azul, cartões com foto em cima, rodapé numerado. */
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#08133d);--ink:light-dark(#0c1a4a,#eef2ff);--soft:light-dark(#4a5578,#b7c2e8);
+--blue:#1f44d6;--deep:#0d2178;--sky:light-dark(#eef2ff,#0f1d58);--grass:light-dark(#1f4a2c,#7fc293);--line:light-dark(#d9e0f5,#24336f);--lb:light-dark(#1f44d6,#9fb4ff)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:110px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Montserrat,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"DM Serif Display",Georgia,serif;font-weight:400;line-height:1.06;text-wrap:balance;margin:0}
+h2{font-size:clamp(34px,9vw,50px)}h3{font-size:24px}
+p{margin:.6em 0}
+a{color:inherit}
+.wrap{max-width:1000px;margin:0 auto;padding:0 20px}
+.read{max-width:660px}
+.band{padding:64px 0}
+.script{font-family:"Dancing Script",cursive;font-size:30px;color:var(--lb);line-height:1;display:block;margin-bottom:8px}
+.lead{font-size:18px;color:var(--soft)}
+/* topo */
+.top{position:sticky;top:0;z-index:10;background:var(--deep);color:#fff;box-shadow:0 2px 14px #0004}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 20px;max-width:1000px;margin:0 auto}
+.brand{font-family:"DM Serif Display",serif;font-size:21px;text-decoration:none;white-space:nowrap}
+.brand i{font-family:"Dancing Script",cursive;font-style:normal;color:#9fb4ff;font-size:22px}
+.pill{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 22px;border-radius:999px;background:#fff;color:var(--deep);font-weight:600;font-size:15px;text-decoration:none;border:0;cursor:pointer;transition:transform .15s}
+.pill:active{transform:scale(.95)}
+.pill.ghost{background:transparent;color:#fff;box-shadow:inset 0 0 0 1.5px #ffffffa0}
+.pill.blue{background:var(--blue);color:#fff}
+.bar .pill{min-height:38px;padding:0 16px;font-size:14px}
+nav .scroll{display:flex;gap:6px;overflow-x:auto;padding:0 14px 10px;max-width:1000px;margin:0 auto;scrollbar-width:none}
+nav a{flex:none;color:#fff;text-decoration:none;font-size:14px;font-weight:500;padding:9px 14px;border-radius:999px;background:#ffffff1a;transition:background .2s}
+nav a.on{background:#fff;color:var(--deep)}
+a:focus-visible,button:focus-visible,textarea:focus-visible,.gal:focus-visible{outline:3px solid #7d9bff;outline-offset:2px}
+/* capa */
+.hero{position:relative;background:#1b3fcf;overflow:hidden}
+.hero{display:flex;justify-content:center}
+.hero .main{display:block;width:100%;max-width:520px;aspect-ratio:720/1172;height:auto;object-fit:cover;background:#0d2178}
+.hero .over{position:absolute;left:50%;bottom:0;transform:translateX(-50%);width:100%;max-width:520px;padding:90px 20px 26px;text-align:center;color:#fff;background:linear-gradient(to top,#0d2178f2 30%,#0d217800);display:flex;flex-direction:column;align-items:center;pointer-events:none}
+.over .o1{font-size:17px;letter-spacing:.01em}.over .o1 b{font-family:"DM Serif Display",serif;font-weight:400;font-size:21px}
+.over .o2{font-family:"Dancing Script",cursive;font-size:clamp(40px,12vw,58px);line-height:.8;margin-top:10px;color:#cfe0ff}
+.over .o3{font-family:"DM Serif Display",serif;font-size:clamp(46px,14vw,70px);line-height:1}
+.over .o4{font-size:14px;margin-top:10px;color:#dfe7ff}
+.over>span{animation:up 1s cubic-bezier(.2,.7,.2,1) both}.over .o2{animation-delay:.15s}.over .o3{animation-delay:.3s}.over .o4{animation-delay:.45s}
+@keyframes up{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:none}}
+@keyframes kb{from{transform:scale(1)}to{transform:scale(1.07)}}
+.cta{background:#1b3fcf;padding:4px 20px 34px;display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+/* faixa */
+.ticker{background:var(--grass);color:#fff;overflow:hidden;white-space:nowrap;padding:14px 0}
+:root[data-theme=dark] .ticker{color:#08133d}
+.ticker div{display:inline-flex;animation:mq 26s linear infinite}
+.ticker span{font-family:"DM Serif Display",serif;font-size:22px;padding-right:34px}
+.ticker span::after{content:"✦";font-size:14px;margin-left:34px;vertical-align:middle}
+@keyframes mq{to{transform:translateX(-50%)}}
+/* tema */
+.tema h2{font-size:clamp(44px,13vw,80px)}
+.verse{border-left:3px solid var(--blue);padding:4px 0 4px 16px;margin:22px 0;font-family:"DM Serif Display",serif;font-size:21px;line-height:1.35}
+.ref{display:inline-block;font-size:13px;font-weight:600;color:var(--lb);background:var(--sky);border-radius:6px;padding:1px 7px;margin:2px 2px 0 0;white-space:nowrap;font-family:Montserrat,sans-serif}
+.on-blue .ref{background:#ffffff26;color:#fff}
+a.ref{text-decoration:none;padding:3px 8px;transition:transform .15s,background .2s}
+a.ref::after{content:" ↗";font-size:11px;opacity:.7}
+a.ref:active{transform:scale(.94)}
+/* azul */
+.on-blue{background:#1b3fcf;color:#fff}
+.on-blue .script{color:#cfe0ff}.on-blue .lead,.on-blue p{color:#dfe7ff}
+/* roteiro */
+.steps{list-style:none;padding:0;margin:28px 0 0}
+.steps li{position:relative;padding:0 0 28px 58px}
+.steps li::before{content:attr(data-n);position:absolute;left:0;top:0;width:40px;height:40px;border-radius:50%;background:#fff;color:#1b3fcf;display:grid;place-items:center;font-family:"DM Serif Display",serif;font-size:19px;transition:transform .5s cubic-bezier(.3,1.6,.5,1) calc(var(--d,0ms) + .2s)}
+.steps li::after{content:"";position:absolute;left:19px;top:44px;bottom:4px;width:2px;background:#ffffff40}
+.steps li:last-child::after{display:none}
+.steps h3{font-size:23px;padding-top:5px;color:#fff}
+/* cartões */
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;margin-top:28px}
+.card{background:var(--bg);border-radius:20px;overflow:hidden;box-shadow:0 6px 24px #0c1a4a1a;display:flex;flex-direction:column}
+.card img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}
+.card .in{padding:20px}
+.card .tag{font-family:"Dancing Script",cursive;font-size:28px;color:var(--grass);line-height:1}
+.card h3{margin:4px 0 6px}
+.card p{color:var(--soft);margin:.3em 0}
+.card ul{padding-left:18px;margin:10px 0 0;color:var(--soft)}.card li{margin:6px 0}
+.card .go{margin-top:auto;padding:0 20px 18px;font-weight:600;color:var(--lb)}
+.top-art{height:96px;display:grid;place-items:center;font-family:"Dancing Script",cursive;font-size:44px;color:#fff;background:linear-gradient(160deg,#1b3fcf,#0d2178)}
+.top-art.g{background:linear-gradient(160deg,#2f6b3f,#163a22)}.top-art.m{background:linear-gradient(160deg,#3a66ff,#1b3fcf)}
+.sky{background:var(--sky)}
+/* níveis */
+.stair{display:grid;gap:10px;margin-top:26px}
+.step{display:grid;grid-template-columns:auto 1fr;gap:14px;align-items:start;background:var(--bg);border-radius:16px;padding:16px;margin-left:calc(var(--i)*16px);box-shadow:0 3px 14px #0c1a4a12}
+.dot{width:52px;height:52px;border-radius:50%;background:var(--grass);color:#fff;display:grid;place-items:center;font:600 13px Montserrat,sans-serif;text-align:center;line-height:1.1}
+:root[data-theme=dark] .dot{color:#08133d}
+.step h3{font-size:22px}.step .who{font-weight:600;font-size:14px;margin:2px 0}.step p{margin:.3em 0;color:var(--soft);font-size:15.5px}
+.photo{margin:28px 0 0}
+.photo>img{display:block;width:100%;height:auto;border-radius:20px}
+.photo figcaption{margin-top:12px;color:var(--soft);font-size:15.5px}
+.photo figcaption b{display:block;font-family:"DM Serif Display",serif;font-weight:400;font-size:25px;line-height:1.2;color:var(--ink);margin-bottom:4px}
+.artkey{display:grid;gap:14px;margin-top:28px;align-items:stretch}
+.artkey img{display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;object-position:top;border-radius:20px}
+.artkey .key{margin:0;display:flex;flex-direction:column;justify-content:center}
+@media (min-width:600px){.artkey{grid-template-columns:minmax(0,.8fr) minmax(0,1fr)}.artkey img{aspect-ratio:auto;height:100%;max-height:560px}}
+.key{margin-top:28px;background:#1b3fcf;color:#fff;border-radius:20px;padding:24px}
+.key .big{font-family:"DM Serif Display",serif;font-size:25px;line-height:1.25}
+.key .ref{background:#ffffff26;color:#fff}
+.gal{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:10px;border-radius:20px;scrollbar-width:none}
+.gal img{flex:0 0 100%;width:100%;height:min(110vw,540px);object-fit:contain;background:#0c1a4a;border-radius:20px;scroll-snap-align:center}
+.galnav{display:flex;align-items:center;justify-content:center;gap:18px;margin-top:8px}
+.galnav button{width:44px;height:44px;border-radius:50%;border:0;background:var(--blue);color:#fff;font-size:24px;line-height:1;cursor:pointer;transition:transform .15s}
+.galnav button:active{transform:scale(.92)}
+.hint{font-size:13px;color:var(--soft)}
+/* dinâmica */
+.dyn label{display:block;font-weight:600;margin:20px 0 8px}
+textarea{width:100%;min-height:92px;font:16px/1.5 Montserrat,sans-serif;color:var(--ink);background:var(--bg);border:1.5px solid var(--line);border-radius:14px;padding:12px}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:26px 0 6px}
+.pair img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center top;border-radius:16px}
+/* declaração */
+.decl{text-align:center}
+.decl .big{font-family:"DM Serif Display",serif;font-size:clamp(27px,7vw,40px);line-height:1.2;text-wrap:balance;margin:14px auto;max-width:760px}
+/* rodapé */
+footer{background:var(--deep);color:#dbe4ff;padding:48px 0 24px}
+.fnav{list-style:none;padding:0;margin:20px 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));border-top:1px solid #ffffff26}
+.fnav a{display:flex;align-items:center;gap:14px;padding:14px 4px;border-bottom:1px solid #ffffff26;text-decoration:none;font-weight:500;min-height:52px}
+.fnav a span{font-family:"DM Serif Display",serif;color:#9fb4ff;font-size:18px;width:28px}
+.fnav a::after{content:"→";margin-left:auto;color:#9fb4ff;transition:transform .2s}
+.fnav a:hover::after{transform:translateX(4px)}
+.copy{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;margin-top:26px;font-size:14px}
+/* animações */
+.rv{opacity:0;transform:translateY(28px);transition:opacity .7s ease var(--d,0ms),transform .7s cubic-bezier(.2,.7,.2,1) var(--d,0ms)}
+.step.rv{transform:translateX(-30px)}.photo.rv,.pair img.rv,.card.rv{transform:translateY(30px) scale(.96)}
+.steps li.rv::before{transform:scale(0)}
+.rv.in{opacity:1;transform:none}.steps li.rv.in::before{transform:none}
+.decl .big.in{animation:glow 2.4s ease .6s both}
+@keyframes glow{50%{text-shadow:0 0 26px #ffffff90}}
+@media (min-width:760px){.three-up .cards{grid-template-columns:repeat(3,1fr)}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.over>span,.ticker div,.decl .big.in{animation:none}.rv{opacity:1;transform:none;transition:none}}
+</style>
+</head>
+<body>
+
+<header class="top">
+<div class="bar"><a class="brand" href="#inicio">À mesa <i>com o</i> Pai</a><a class="pill" href="#dinamica">Dinâmica</a></div>
+<nav aria-label="Seções"><div class="scroll" id="nav">
+<a href="#inicio">Início</a><a href="#tema">Tema</a><a href="#roteiro">Roteiro</a><a href="#tres">3 paternidades</a><a href="#relacionamentos">Relacionamentos</a><a href="#niveis">4 níveis</a><a href="#dinamica">Dinâmica</a><a href="#frutos">Frutos</a><a href="#declaracao">Declaração</a>
+</div></nav>
+</header>
+
+<section class="hero" id="inicio">
+<video class="main" src="capa.mp4" poster="capa-poster.jpg" autoplay muted loop playsinline preload="auto" aria-label="Momentos de ministração na conferência"></video>
+<div class="over"><span class="o1">Conferência <b>Paternidade</b></span><span class="o2">à mesa</span><span class="o3">COM O PAI</span><span class="o4">27 a 29 de novembro de 2026</span></div>
+</section>
+<div class="cta"><a class="pill" href="#roteiro">Acompanhe a mensagem</a><a class="pill ghost" href="#dinamica">Ir para a dinâmica</a></div>
+
+<div class="ticker" aria-hidden="true"><div id="tick"></div></div>
+
+<section class="band tema" id="tema"><div class="wrap read">
+<span class="script">Workshop</span>
+<h2>Do órfão ao filho.</h2>
+<p class="lead">Paternidade que gera legado.</p>
+<p class="verse">“Ele converterá o coração dos pais aos filhos e o coração dos filhos a seus pais.” <span class="ref">Ml 4:6</span></p>
+<p>Deus é Pai antes de ser Senhor. Só gera filhos quem vive como filho. E paternidade é transmitir legado, não só herança.</p>
+<p><b>Texto-base:</b> <span class="ref">Malaquias 4:6</span> <span class="ref">Lucas 15:11-32</span></p>
+<p><b>Para começar, pense:</b> quem foi pai para você na fé?</p>
+</div></section>
+
+<section class="band on-blue" id="roteiro"><div class="wrap read">
+<span class="script">Acompanhe</span>
+<h2>O caminho da mensagem</h2>
+<p class="lead">“Ninguém pode ser feliz longe do Pai.”</p>
+<ol class="steps" id="steps"></ol>
+<figure class="photo">
+<img src="curso2020.jpg" alt="Curso Paternidade, Dia dos Pais de 2020: fotos do grupo e de uma família" width="1179" height="942" loading="lazy">
+<figcaption style="color:#dfe7ff"><b style="color:#fff">Uma cultura de pertença, ativação e propósito.</b> Curso Paternidade, Dia dos Pais de 2020.</figcaption>
+</figure>
+</div></section>
+
+<section class="band three-up" id="tres"><div class="wrap">
+<span class="script">Dada, revelada, escolhida</span>
+<h2>As três paternidades</h2>
+<p class="lead read">A paternidade biológica é dada, a celestial é revelada e a espiritual é escolhida e construída.</p>
+<div class="cards" id="three"></div>
+</div></section>
+
+<section class="band sky three-up" id="relacionamentos"><div class="wrap">
+<span class="script">Aqui, ninguém caminha sozinho</span>
+<h2>Relacionamentos que geram legado</h2>
+<div class="cards">
+<article class="card"><img src="oracao.jpg" alt="Quatro pessoas em pé, orando de olhos fechados e mãos abertas" width="1179" height="646" loading="lazy"><div class="in"><h3>Nada começa grande</h3><p>Nem os relacionamentos. Leva tempo e intencionalidade. Jesus chamou os doze “para que estivessem com Ele” antes de enviá-los.</p><span class="ref">Mc 3:14</span></div></article>
+<article class="card"><img src="processo.jpg" alt="Quatro amigos abraçados e sorrindo em uma festa" width="1179" height="1167" loading="lazy" style="object-position:center 30%"><div class="in"><h3>A maturidade é gerada no processo</h3><p>Ferro afia ferro: é na convivência, nos acertos e nos erros, que um molda o outro.</p><span class="ref">Pv 27:17</span></div></article>
+<article class="card"><img src="ensinar.jpg" alt="Dois homens de quimono sorrindo, um deles segurando um diploma de faixa" width="987" height="1100" loading="lazy" style="object-position:center 25%"><div class="in"><h3>Senta para aprender, levanta para ensinar</h3><p>Uma hora você senta para aprender; outra hora você se levanta para ensinar. Esse é o fluxo do relacionamento saudável.</p><span class="ref">2Tm 2:2</span></div></article>
+</div>
+</div></section>
+
+<section class="band" id="niveis"><div class="wrap read">
+<span class="script">A escada</span>
+<h2>Quatro níveis até a paternidade espiritual</h2>
+<p class="lead">Uma evolução intencional do relacionamento: leva anos, custa caro e nem todos chegam lá. Um jeito de enxergar os círculos ao redor de Jesus.</p>
+<div class="stair" id="stair"></div>
+<figure class="photo">
+<img src="relacionamento.jpg" alt="Grupo reunido em uma casa, sorrindo para uma selfie" width="1179" height="667" loading="lazy">
+<figcaption><b>Cada um vive o nível em que persevera.</b></figcaption>
+</figure>
+<div class="artkey">
+<img src="lateral.jpg" alt="Dois homens se abraçam emocionados. Texto: A verdadeira compreensão da paternidade de Deus começa quando desejamos mais quem Ele é do que aquilo que Ele pode nos dar." width="355" height="1098" loading="lazy">
+<div class="key">
+<p class="big">Muitos queriam o milagre; poucos quiseram o legado.</p>
+<p>Os três também falharam: dormiram no Getsêmani, fugiram, Pedro negou. Mas voltaram e foram restaurados <span class="ref">Jo 21:15-19</span>. Paternidade não é filho perfeito; é filho que não vai embora de vez.</p>
+</div>
+</div>
+<div class="cards" style="grid-template-columns:minmax(0,1fr)">
+<article class="card"><div class="in"><h3>A mesma escada em Eliseu</h3><p>Elias diz três vezes “fique aqui” (Gilgal, Betel, Jericó); Eliseu responde “não te deixarei”. Cinquenta filhos dos profetas “ficaram de longe”: viam, mas não atravessaram o Jordão. Só quem atravessou recebeu a porção dobrada.</p><span class="ref">2Rs 2</span></div></article>
+<article class="card"><div class="in"><h3>Na cruz</h3><p>“Mulher, eis aí o teu filho… eis aí a tua mãe.” João assume o lugar pelo legado, não pela herança. Não é mais sobre o pai; é sobre o que eu faço com o que recebi.</p><span class="ref">Jo 19:26-27</span></div></article>
+</div>
+<figure class="photo">
+<div class="gal" tabindex="0" aria-label="Galeria de fotos">
+<img src="processo1.jpg" alt="Quatro amigos sorrindo ao lado de um bolo" width="943" height="1100" loading="lazy">
+<img src="processo4.jpg" alt="Homem sorrindo com um recém-nascido no colo" width="825" height="1100" loading="lazy">
+</div>
+<div class="galnav"><button type="button" class="prev" aria-label="Foto anterior">‹</button><span class="hint count">1 / 2</span><button type="button" class="next" aria-label="Próxima foto">›</button></div>
+<figcaption><b>Nem tudo nasce bonito.</b> Deus aperfeiçoa no processo; essa é a maturidade de Deus. Relacionamentos curam, e os saudáveis permanecem. <span class="ref">Fp 1:6</span></figcaption>
+</figure>
+</div></section>
+
+<section class="band sky dyn" id="dinamica"><div class="wrap read">
+<span class="script">Em grupos de 3 ou 4</span>
+<h2>Dinâmica</h2>
+<p class="hint">Suas respostas ficam salvas só neste celular.</p>
+<form id="form" onsubmit="return false">
+<label for="q1">1. Quem foi pai ou mãe espiritual para você?</label><textarea id="q1"></textarea>
+<label for="q2">2. Em qual área você tem transferido culpa em vez de assumir responsabilidade?</label><textarea id="q2"></textarea>
+<label for="q3">3. Para quem você está passando o bastão hoje?</label><textarea id="q3"></textarea>
+<label for="q4">Um nome e um passo concreto para esta semana</label><textarea id="q4"></textarea>
+<p><button class="pill blue" type="button" id="copy">Copiar minhas respostas</button> <span class="hint" id="msg" role="status"></span></p>
+</form>
+</div></section>
+
+<section class="band" id="frutos"><div class="wrap read">
+<span class="script">Não desista!</span>
+<h2>A continuidade gera frutos extraordinários</h2>
+<div class="pair">
+<img src="frutos1.jpg" alt="Família reunida ao ar livre: pai, mãe, um bebê e uma menina" width="900" height="1089" loading="lazy">
+<img src="frutos2.jpg" alt="Menina sorrindo, abraçando o irmão bebê" width="900" height="1008" loading="lazy">
+</div>
+<p class="verse">“Não nos cansemos de fazer o bem, porque a seu tempo colheremos, se não desanimarmos.” <span class="ref">Gl 6:9</span></p>
+<figure class="photo">
+<img src="eterno.jpg" alt="Uma senhora e um homem abraçados, sorrindo" width="1000" height="995" loading="lazy">
+<figcaption><b>Nem tudo é para sempre, mas pode ser eterno.</b> As coisas que se veem são temporárias; as que não se veem são eternas. <span class="ref">2Co 4:18</span></figcaption>
+</figure>
+<figure class="photo">
+<div class="gal" tabindex="0" aria-label="Galeria de fotos">
+<img src="processo2.jpg" alt="Dois amigos em uma selfie no saguão de um evento" width="1100" height="788" loading="lazy">
+<img src="processo3.jpg" alt="Três amigos sorrindo, sentados em uma conferência" width="1024" height="768" loading="lazy">
+<img src="filho3.jpg" alt="Dois amigos sorrindo em uma selfie" width="825" height="1100" loading="lazy">
+</div>
+<div class="galnav"><button type="button" class="prev" aria-label="Foto anterior">‹</button><span class="hint count">1 / 3</span><button type="button" class="next" aria-label="Próxima foto">›</button></div>
+<figcaption><b>Escolha ser filho! Relacione-se!</b></figcaption>
+</figure>
+</div></section>
+
+<section class="band on-blue decl" id="declaracao"><div class="wrap">
+<span class="script">Declaração</span>
+<p class="big">“Eu não sou o começo, não sou o fim, sou o meio. Recebi de alguém, aprendi com alguém, e o que Deus colocou em mim será entregue a alguém.”</p>
+<p>Todos podem ser filhos do Pai celestial hoje. <span class="ref">Jo 1:12</span></p>
+</div></section>
+
+<footer><div class="wrap">
+<a class="brand" href="#inicio" style="color:#fff">À mesa <i>com o</i> Pai</a>
+<p>Conferência Paternidade · 27 a 29 de novembro de 2026</p>
+<ul class="fnav" id="fnav"></ul>
+<div class="copy"><span>© 2026 · Workshop Do órfão ao filho</span><a href="#inicio">Volte ao topo ↑</a></div>
+</div></footer>
+
+<script>{
+const refs=a=>a.map(r=>`<span class="ref">${r}</span>`).join(' ');
+const tick=Array(2).fill(['À mesa com o Pai','Do órfão ao filho','Paternidade que gera legado','Escolha ser filho'].map(t=>`<span>${t}</span>`).join('')).join('');
+document.getElementById('tick').innerHTML=tick;
+const steps=[
+{n:'1',t:'A raiz: uma crise de filiação',p:'O pecado é ruptura de relacionamento, não só quebra de regra: o homem se esconde. Adão transfere a culpa; Jesus assume. Toda crise de autoridade começa como uma crise de relacionamento.',r:['Gn 3']},
+{n:'2',t:'O retrato do Pai',p:'O filho pródigo quer a herança sem a casa; o mais velho está em casa com coração de empregado. O Pai corre, abraça e restaura a identidade: anel, roupa, sandália. Aba, Pai.',r:['Lc 15','Rm 8:15']},
+{n:'3',t:'Herança × legado',p:'José, ramo frutífero junto à fonte. Herança se recebe; legado se pratica. Uma geração quer a plataforma sem o processo, a posição sem a paternidade. Herança sem legado se perde.',r:['Gn 49:22-26']},
+{n:'4',t:'Paternidade que não controla',p:'Muitos desigrejados estão feridos, não desviados: encontraram controle, não paternidade. Autoridade sem relacionamento vira controle; relacionamento sem verdade vira desordem. José pôs a mesa para quem o feriu.',r:['2Sm 4:4']},
+{n:'5',t:'Paternidade na prática',p:'Em casa: presença no dia a dia e responsabilidade assumida. Na igreja: ensinar, acompanhar, corrigir, encorajar, confiar. “Isso precisa mudar, mas eu continuo acreditando em você.”',r:['Dt 6:6-7','2Tm 2:1-2']}];
+document.getElementById('steps').innerHTML=steps.map(s=>`<li data-n="${s.n}"><h3>${s.t}</h3><p>${s.p}</p>${refs(s.r)}</li>`).join('');
+const three=[
+{c:'',tag:'dada',t:'Biológica',p:'Recebida, não escolhida. Vem por herança, mas o legado eu escolho.',l:['Pai ausente não é sentença final: “o Senhor me acolherá” <span class="ref">Sl 27:10</span>','O filho que não repete os pecados do pai vive <span class="ref">Ez 18:14-17</span>','Timóteo recebeu legado da avó, da mãe e de Paulo <span class="ref">2Tm 1:5</span>','Sem e Jafé cobrem a nudez de Noé: o filho maduro cobre, não expõe <span class="ref">Gn 9:20-27</span>']},
+{c:'m',tag:'revelada',t:'Celestial',p:'Muitos têm dificuldade de chamar Deus de Pai por causa do pai biológico. A ferida precisa ser curada para conhecermos Deus como Ele é.',l:['“Quem me vê, vê o Pai” <span class="ref">Jo 14:9</span>','Espírito de adoção, não de medo: Aba, Pai <span class="ref">Rm 8:15-16</span>','Pai dos órfãos, que faz o solitário habitar em família <span class="ref">Sl 68:5-6</span>','O Consolador: “não vos deixarei órfãos” <span class="ref">Jo 14:16-18</span>','Jesus, primogênito entre muitos irmãos <span class="ref">Rm 8:29</span>']},
+{c:'g',tag:'escolhida',t:'Espiritual',p:'Uma escolha e uma unção compartilhada: o legado executado. Nasce de relacionamento intencional, de um café para uma mentoria, da mentoria para a vida.',l:['“Ainda que tenham dez mil tutores, não têm muitos pais” <span class="ref">1Co 4:15</span>','Elias e Eliseu: “meu pai, meu pai” <span class="ref">2Rs 2:12</span>','Moisés e Josué, que não se apartava da tenda <span class="ref">Êx 33:11</span>','Paulo e Timóteo, “verdadeiro filho na fé” <span class="ref">1Tm 1:2</span>']}];
+document.getElementById('three').innerHTML=three.map(c=>`<article class="card"><div class="top-art ${c.c}">${c.tag}</div><div class="in"><h3>${c.t}</h3><p>${c.p}</p><ul>${c.l.map(x=>`<li>${x}</li>`).join('')}</ul></div></article>`).join('');
+const lv=[
+{c:'multidão',t:'Mentoria',w:'A multidão: Sermão do Monte, pães e peixes',p:'Ouve quando quer, aplica o que quer; pega o milagre e vai embora.',r:['Mt 5–7','Jo 6:26','Jo 6:66']},
+{c:'70',t:'Liderança',w:'Os setenta, enviados de dois em dois',p:'Obedece à autoridade e executa, mas não paga o preço inteiro.',r:['Lc 10:1-17','Hb 13:17']},
+{c:'12',t:'Discipulado',w:'Os doze: tempestade, “fantasma”, mesa',p:'Paga o preço, segue os passos, vive a tempestade e a calmaria junto.',r:['Mc 3:14','Mc 4:35-41','Lc 14:27-33']},
+{c:'3',t:'Paternidade',w:'Pedro, Tiago e João; João aos pés da cruz',p:'Vê a glória e a fraqueza, permanece e assume o legado.',r:['Mt 17:1-8','Mt 26:37-38','Jo 19:26-27']}];
+document.getElementById('stair').innerHTML=lv.map((l,i)=>`<div class="step" style="--i:${i}"><div class="dot"${l.c.length>3?' style="font-size:10px"':''}>${l.c}</div><div><h3>${i+1}. ${l.t}</h3><div class="who">${l.w}</div><p>${l.p}</p>${refs(l.r)}</div></div>`).join('');
+const nav=document.getElementById('nav'),links=[...nav.querySelectorAll('a')];
+document.getElementById('fnav').innerHTML=links.map((a,i)=>`<li><a href="${a.getAttribute('href')}"><span>${String(i+1).padStart(2,'0')}</span>${a.textContent}</a></li>`).join('');
+const ids=['q1','q2','q3','q4'];
+ids.forEach(id=>{const t=document.getElementById(id);try{t.value=localStorage.getItem('pat-'+id)||''}catch(e){}t.addEventListener('input',()=>{try{localStorage.setItem('pat-'+id,t.value)}catch(e){}})});
+document.getElementById('copy').addEventListener('click',async()=>{
+ const txt=ids.map(id=>document.querySelector(`label[for=${id}]`).textContent+'\n'+document.getElementById(id).value).join('\n\n');
+ const m=document.getElementById('msg');
+ try{await navigator.clipboard.writeText(txt);m.textContent='Copiado!'}catch(e){m.textContent='Não foi possível copiar aqui.'}});
+document.querySelectorAll('.gal').forEach(gal=>{
+ const fig=gal.closest('figure'),gi=[...gal.children],cnt=fig.querySelector('.count');
+ const cur=()=>Math.round(gal.scrollLeft/(gal.clientWidth+10));
+ const go=d=>{const i=Math.max(0,Math.min(gi.length-1,cur()+d));gal.scrollTo({left:gi[i].offsetLeft-gal.offsetLeft,behavior:'smooth'})};
+ fig.querySelector('.prev').addEventListener('click',()=>go(-1));
+ fig.querySelector('.next').addEventListener('click',()=>go(1));
+ gal.addEventListener('keydown',e=>{if(e.key==='ArrowLeft'){e.preventDefault();go(-1)}if(e.key==='ArrowRight'){e.preventDefault();go(1)}});
+ gal.addEventListener('scroll',()=>{cnt.textContent=(cur()+1)+' / '+gi.length},{passive:true});
+});
+const io=new IntersectionObserver(es=>{es.forEach(e=>{if(!e.isIntersecting)return;
+ links.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+e.target.id));
+ const a=links.find(a=>a.classList.contains('on'));
+ if(a)nav.scrollTo({left:a.offsetLeft-(nav.clientWidth-a.offsetWidth)/2,behavior:'smooth'})})},{rootMargin:'-45% 0px -50% 0px'});
+document.querySelectorAll('section[id]').forEach(s=>io.observe(s));
+const BK={'Gn':'GEN','Êx':'EXO','Dt':'DEU','2Sm':'2SA','1Rs':'1KI','2Rs':'2KI','Sl':'PSA','Pv':'PRO','Is':'ISA','Ez':'EZK','Ml':'MAL','Malaquias':'MAL','Mt':'MAT','Mc':'MRK','Lc':'LUK','Lucas':'LUK','Jo':'JHN','At':'ACT','Rm':'ROM','1Co':'1CO','2Co':'2CO','Gl':'GAL','Fp':'PHP','1Tm':'1TI','2Tm':'2TI','Hb':'HEB'};
+document.querySelectorAll('span.ref').forEach(sp=>{
+ const m=sp.textContent.trim().match(/^(\d?\s?[A-Za-zÀ-ú]+)\s+(\d+)(?:[–-](\d+)(?!:))?(?::(\d+)(?:-(\d+))?)?/);
+ if(!m||!BK[m[1].replace(/\s/g,'')])return;
+ let p=BK[m[1].replace(/\s/g,'')]+'.'+m[2];
+ if(m[4])p+='.'+m[4]+(m[5]?'-'+m[5]:'');
+ const a=document.createElement('a');
+ a.className='ref';a.href='https://www.bible.com/pt/bible/129/'+p+'.NVI';a.target='_blank';a.rel='noopener';
+ a.textContent=sp.textContent;a.setAttribute('aria-label','Ler '+sp.textContent+' na Bíblia');
+ sp.replaceWith(a);
+});
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches){
+ const sel='.band .script,.band h2,.band .lead,.band .verse,.steps li,.card,.step,.photo,.pair img,.key,.dyn label,.dyn textarea,.decl .big';
+ const els=[...document.querySelectorAll(sel)];
+ els.forEach(el=>{el.classList.add('rv');const sib=[...el.parentElement.children].filter(x=>x.matches(sel));el.style.setProperty('--d',Math.min(sib.indexOf(el),4)*100+'ms')});
+ const ro=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');ro.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px'});
+ els.forEach(el=>ro.observe(el));
+}
+}</script>
+</body>
+</html>
